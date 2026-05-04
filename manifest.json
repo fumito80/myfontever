@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "My font ever",
+  "version": "1.0",
+  "description": "主にvscode-server用にカスタムフォントを",
+  "content_scripts": [
+    {
+      "matches": [
+        "http://localhost:8000/*",
+        "http://127.0.0.1/*"
+      ],
+      "css": [
+        "my-font-ever.css"
+      ]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "ttf/CascadiaCode.ttf",
+        "ttf/CascadiaCodeItalic.ttf",
+        "my-font-ever.css"
+      ],
+      "matches": [
+        "http://localhost:8000/*",
+        "http://127.0.0.1:8000/*"
+      ]
+    }
+  ]
+}

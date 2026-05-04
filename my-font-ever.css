@@ -1,0 +1,27 @@
+@font-face {
+    font-family: 'Cascadia Code';
+    font-style: normal;
+    font-weight: 400;
+    src: url(chrome-extension://jjggankocffehfllolgkpiaemaihflli/ttf/CascadiaCode.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Cascadia Code';
+    font-style: normal;
+    font-weight: 700;
+    src: url(chrome-extension://jjggankocffehfllolgkpiaemaihflli/ttf/CascadiaCode.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Cascadia Code';
+    font-style: italic;
+    font-weight: 400;
+    src: url(chrome-extension://jjggankocffehfllolgkpiaemaihflli/ttf/CascadiaCodeItalic.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: 'Cascadia Code';
+    font-style: italic;
+    font-weight: 700;
+    src: url(chrome-extension://jjggankocffehfllolgkpiaemaihflli/ttf/CascadiaCodeItalic.ttf) format('truetype');
+}
